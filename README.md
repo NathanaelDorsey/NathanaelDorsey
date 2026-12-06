@@ -90,6 +90,5 @@ Software Engineer (Java) • AI Security Engineer • Web Application Security E
 
 ---
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=NathanaelDorsey&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" />
-</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=NathanaelDorsey&show_icons=true&theme=default&hide_border=true&count_private=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NathanaelDorsey&layout=compact&theme=default&hide_border=true)
