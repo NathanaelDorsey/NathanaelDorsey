@@ -66,8 +66,6 @@ local nathanael = {
 ---
 
 ## 📫 Connect
-
-- **GitHub:** [github.com/NathanaelDorsey](https://github.com/NathanaelDorsey)
 - **Website:** [nathanaeldorsey.dev](https://nathanaeldorsey.pages.dev/)
 - **LinkedIn:** [linkedin.com/in/nathanael-d-379779212](https://www.linkedin.com/in/nathanael-d-379779212/)
 - **Email:** nathanaeldorsey@gmail.com
