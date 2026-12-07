@@ -5,8 +5,8 @@ local nathanael = {
   role = "software engineer (java) / security engineer",
   focus = { "ai security", "web app security", "cloud security" },
   education = {
-    ms = "cyber & information security (3.54) — st. john's university, 2026",
-    bs = "computer science, cyber security systems (2.97) — st. john's university, 2024",
+    ms = "cyber & information security — st. john's university, 2026",
+    bs = "computer science, cyber security systems — st. john's university, 2024",
   },
   location = "new york, ny",
   harness = "pi",
