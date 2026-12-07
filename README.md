@@ -60,7 +60,7 @@ local nathanael = {
 ## 📚 Education
 
 **St. John's University** (ABET/NSA Accredited)
-- **MS Cyber & Information Security** — Expected May 2026 | **GPA: 3.54**
+- **MS Cyber & Information Security** — May 2026 | **GPA: 3.54**
 - **BS Computer Science, Cyber Security Systems** — May 2024 | **GPA: 2.97**
 
 ---
